@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài nguyên học tập</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent: #60a5fa;
+            --border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 0 1.5rem 4rem;
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--primary-bg);
+            background-image:
+                radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%),
+                radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text-primary);
+        }
+
+        .page-header {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 0 2.5rem;
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        .back-home:hover,
+        .back-home:focus-visible {
+            color: var(--accent);
+        }
+
+        h1 {
+            margin-bottom: 0.75rem;
+            font-size: clamp(2.25rem, 6vw, 3.5rem);
+            font-weight: 700;
+            background: linear-gradient(to right, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            max-width: 700px;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .resource-group {
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        h2 {
+            margin-bottom: 1rem;
+            font-size: 1.35rem;
+        }
+
+        .resource-list {
+            display: grid;
+            gap: 0.75rem;
+            list-style: none;
+        }
+
+        .resource-link {
+            display: block;
+            padding: 0.9rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .resource-link:hover,
+        .resource-link:focus-visible {
+            border-color: rgba(96, 165, 250, 0.6);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .resource-name {
+            display: block;
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+        }
+
+        .resource-url {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0 1rem 2rem; }
+            .page-header { padding-top: 2rem; }
+            .resource-group { padding: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <a class="back-home" href="../index.html">← Quay lại trang chủ</a>
+        <h1>Tài nguyên học tập</h1>
+        <p class="subtitle">Tổng hợp các website, khóa học, repository và tài liệu trực quan hữu ích cho việc học.</p>
+    </header>
+
+    <main>
+        <section class="resource-group" aria-labelledby="rag-ai-heading">
+            <h2 id="rag-ai-heading">RAG và AI</h2>
+            <ul class="resource-list">
+                <li><a class="resource-link" href="https://github.com/ngophatneknha/ai-engineering-hub" target="_blank" rel="noopener noreferrer"><span class="resource-name">Học RAG</span><span class="resource-url">https://github.com/ngophatneknha/ai-engineering-hub</span></a></li>
+                <li><a class="resource-link" href="https://github.com/langchain-ai/rag-from-scratch" target="_blank" rel="noopener noreferrer"><span class="resource-name">RAG from Scratch</span><span class="resource-url">https://github.com/langchain-ai/rag-from-scratch</span></a></li>
+                <li><a class="resource-link" href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank" rel="noopener noreferrer"><span class="resource-name">Production Agentic RAG Course</span><span class="resource-url">https://github.com/jamwithai/production-agentic-rag-course</span></a></li>
+                <li><a class="resource-link" href="https://www.youtube.com/watch?v=eJDb4esAC5s" target="_blank" rel="noopener noreferrer"><span class="resource-name">AI Agent từ A đến Z: xây hệ thống Agentic AI thật sự hiệu quả theo Andrew Ng</span><span class="resource-url">https://www.youtube.com/watch?v=eJDb4esAC5s</span></a></li>
+                <li><a class="resource-link" href="https://www.youtube.com/watch?v=JTVx6i6MzVw" target="_blank" rel="noopener noreferrer"><span class="resource-name">GraphRAG: Building a Smarter AI System (full walkthrough)</span><span class="resource-url">https://www.youtube.com/watch?v=JTVx6i6MzVw</span></a></li>
+                <li><a class="resource-link" href="https://github.com/Shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener noreferrer"><span class="resource-name">Awesome LLM Apps</span><span class="resource-url">https://github.com/Shubhamsaboo/awesome-llm-apps</span></a></li>
+                <li><a class="resource-link" href="https://agentkit.best/?ref=TDJQV4CK" target="_blank" rel="noopener noreferrer"><span class="resource-name">AgentKit</span><span class="resource-url">https://agentkit.best/?ref=TDJQV4CK</span></a></li>
+            </ul>
+        </section>
+
+        <section class="resource-group" aria-labelledby="visual-heading">
+            <h2 id="visual-heading">Tài liệu trực quan</h2>
+            <ul class="resource-list">
+                <li><a class="resource-link" href="https://byte-sized-algorithms.vercel.app" target="_blank" rel="noopener noreferrer"><span class="resource-name">Cấu trúc dữ liệu trực quan</span><span class="resource-url">https://byte-sized-algorithms.vercel.app</span></a></li>
+                <li><a class="resource-link" href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="resource-name">System Design trực quan</span><span class="resource-url">https://designed-to-scale.vercel.app/</span></a></li>
+                <li><a class="resource-link" href="https://well-kept-secrets.vercel.app/#/e2e-encryption/7" target="_blank" rel="noopener noreferrer"><span class="resource-name">Security trực quan</span><span class="resource-url">https://well-kept-secrets.vercel.app/#/e2e-encryption/7</span></a></li>
+                <li><a class="resource-link" href="https://os-visualized.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="resource-name">OS trực quan</span><span class="resource-url">https://os-visualized.vercel.app/</span></a></li>
+                <li><a class="resource-link" href="https://particles.casberry.in" target="_blank" rel="noopener noreferrer"><span class="resource-name">Hình chuyển động đẹp</span><span class="resource-url">https://particles.casberry.in</span></a></li>
+            </ul>
+        </section>
+
+        <section class="resource-group" aria-labelledby="tools-heading">
+            <h2 id="tools-heading">Cloud và công cụ phát triển</h2>
+            <ul class="resource-list">
+                <li><a class="resource-link" href="https://fromcodetocloud.info/infographic/" target="_blank" rel="noopener noreferrer"><span class="resource-name">Kiến thức AWS</span><span class="resource-url">https://fromcodetocloud.info/infographic/</span></a></li>
+                <li><a class="resource-link" href="https://labaws.site/" target="_blank" rel="noopener noreferrer"><span class="resource-name">AWS Lab Hub</span><span class="resource-url">https://labaws.site/</span></a></li>
+                <li><a class="resource-link" href="https://github.com/coollabsio/coolify" target="_blank" rel="noopener noreferrer"><span class="resource-name">Coolify</span><span class="resource-url">https://github.com/coollabsio/coolify</span></a></li>
+                <li><a class="resource-link" href="https://www.onorca.dev/" target="_blank" rel="noopener noreferrer"><span class="resource-name">Orca</span><span class="resource-url">https://www.onorca.dev/</span></a></li>
+                <li><a class="resource-link" href="https://github.com/can1357/oh-my-pi" target="_blank" rel="noopener noreferrer"><span class="resource-name">Oh My Pi</span><span class="resource-url">https://github.com/can1357/oh-my-pi</span></a></li>
+                <li><a class="resource-link" href="https://git-scm.com/install/" target="_blank" rel="noopener noreferrer"><span class="resource-name">Git</span><span class="resource-url">https://git-scm.com/install/</span></a></li>
+                <li><a class="resource-link" href="https://orbstack.dev/" target="_blank" rel="noopener noreferrer"><span class="resource-name">OrbStack</span><span class="resource-url">https://orbstack.dev/</span></a></li>
+                <li><a class="resource-link" href="https://developers.cloudflare.com/tunnel/" target="_blank" rel="noopener noreferrer"><span class="resource-name">Cloudflare Tunnel</span><span class="resource-url">https://developers.cloudflare.com/tunnel/</span></a></li>
+                <li><a class="resource-link" href="https://dokploy.com" target="_blank" rel="noopener noreferrer"><span class="resource-name">Dokploy</span><span class="resource-url">https://dokploy.com</span></a></li>
+                <li><a class="resource-link" href="https://devolutions.net/remote-desktop-manager" target="_blank" rel="noopener noreferrer"><span class="resource-name">Remote Desktop Manager</span><span class="resource-url">https://devolutions.net/remote-desktop-manager</span></a></li>
+            </ul>
+        </section>
+
+        <section class="resource-group" aria-labelledby="books-heading">
+            <h2 id="books-heading">Sách và khóa học</h2>
+            <ul class="resource-list">
+                <li><a class="resource-link" href="https://github.com/anonystick/anonystick" target="_blank" rel="noopener noreferrer"><span class="resource-name">Hơn 50 cuốn sách: Clean Code, DDD, Microservices, Concurrency, Design Patterns</span><span class="resource-url">https://github.com/anonystick/anonystick</span></a></li>
+                <li><a class="resource-link" href="https://github.com/ashishps1/awesome-system-design-resources" target="_blank" rel="noopener noreferrer"><span class="resource-name">Tổng hợp tài nguyên miễn phí về System Design</span><span class="resource-url">https://github.com/ashishps1/awesome-system-design-resources</span></a></li>
+                <li><a class="resource-link" href="https://www.youtube.com/@NetNinja/playlists" target="_blank" rel="noopener noreferrer"><span class="resource-name">Net Ninja — Playlists</span><span class="resource-url">https://www.youtube.com/@NetNinja/playlists</span></a></li>
+            </ul>
+        </section>
+
+        <section class="resource-group" aria-labelledby="security-heading">
+            <h2 id="security-heading">Bảo mật</h2>
+            <ul class="resource-list">
+                <li><a class="resource-link" href="https://github.com/tanviet12/vbsec" target="_blank" rel="noopener noreferrer"><span class="resource-name">Skill scan bảo mật cho Vibe Code — VBSEC</span><span class="resource-url">https://github.com/tanviet12/vbsec</span></a></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
