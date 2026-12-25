@@ -192,46 +192,9 @@
             header { margin-top: 3rem; }
         }
 
-        .lang-switcher {
-            position: absolute;
-            top: 1.5rem;
-            right: 2rem;
-            display: flex;
-            gap: 0.5rem;
-            background: var(--card-bg);
-            padding: 0.5rem;
-            border-radius: 9999px;
-            border: 1px solid var(--border-color);
-            backdrop-filter: blur(10px);
-            z-index: 100;
-        }
-
-        .lang-switcher a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            padding: 0.25rem 0.75rem;
-            border-radius: 9999px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .lang-switcher a.active {
-            background: var(--accent);
-            color: white;
-        }
-
-        .lang-switcher a:hover:not(.active) {
-            color: var(--text-primary);
-        }
     </style>
 </head>
 <body>
-    <div class="lang-switcher">
-        <a href="index.html" class="active">EN</a>
-        <a href="index_vi.html">VI</a>
-        <a href="index_ja.html">JA</a>
-    </div>
 
     <header>
         <h1>Learning Platform</h1>
@@ -239,27 +202,6 @@
     </header>
 
     <main>
-        <!-- Course Card 1 -->
-        <a href="claude-code-best-practice-course/index.html" class="course-card">
-            <span class="course-tag">AI Assistant</span>
-            <h2 class="course-title">Claude Code Best Practice</h2>
-            <p class="course-description">Master the art of coding with AI. Learn best practices, efficient prompting, and advanced workflows to supercharge your development process.</p>
-            <div class="course-footer">
-                <span>Start Learning</span>
-                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
-        </a>
-
-        <!-- Course Card 2 -->
-        <a href="bmad-method-course/index.html" class="course-card">
-            <span class="course-tag">Agentic Framework</span>
-            <h2 class="course-title">BMAD Method</h2>
-            <p class="course-description">Learn to build advanced AI agents using the BMAD method. From analysis to implementation, master the four-phase workflow.</p>
-            <div class="course-footer">
-                <span>Start Learning</span>
-                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
-        </a>
 
         <!-- CheatSheet Card -->
         <a href="cheatsheet/index.html" class="course-card">
@@ -268,6 +210,16 @@
             <p class="course-description">Quick reference guides for various technologies. Find Git, Docker, and other essential commands in one place.</p>
             <div class="course-footer">
                 <span>View Cheatsheets</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+        </a>
+
+        <a href="learning-resources/index.html" class="course-card">
+            <span class="course-tag">Learning</span>
+            <h2 class="course-title">Learning Resources</h2>
+            <p class="course-description">A curated collection of useful websites, courses, repositories, and visual learning resources.</p>
+            <div class="course-footer">
+                <span>Browse Resources</span>
                 <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </div>
         </a>
